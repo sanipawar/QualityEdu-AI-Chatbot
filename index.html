@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Ai chatbot </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">🎓</div>
+      <div>
+        <h2>QualityEdu</h2>
+        <span>AI Learning Assistant</span>
+      </div>
+    </div>
+
+    <button class="new-chat" onclick="newChat()">＋ New Conversation</button>
+
+    <p class="section-title">LEARNING SPACE</p>
+
+    <div class="nav-item" onclick="quickAsk('Explain Artificial Intelligence')">🤖 AI Learning</div>
+    <div class="nav-item" onclick="quickAsk('Explain Digital Education')">💻 Digital Education</div>
+    <div class="nav-item" onclick="quickAsk('Give me study tips')">📚 Study Resources</div>
+    <div class="nav-item" onclick="quickAsk('How can I prepare for exams?')">📝 Exam Preparation</div>
+    <div class="nav-item" onclick="quickAsk('What is SDG 4?')">🌍 SDG 4 Education</div>
+
+    <div class="sidebar-card">
+      <div class="card-icon">✨</div>
+      <h3>Knowledge for Everyone</h3>
+      <p>Making quality education accessible to all.</p>
+    </div>
+
+    <div class="sidebar-footer">
+      <span>🌐</span> Empowering Every Learner
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <header class="topbar">
+      <div>
+        <div class="mobile-brand">🎓 QualityEdu</div>
+        <span class="online-dot"></span>
+        <span class="online-text">AI Assistant Online</span>
+      </div>
+
+      <div class="profile">S</div>
+    </header>
+
+    <!-- CHAT -->
+    <section class="chat-area" id="chatArea">
+
+      <div class="welcome" id="welcome">
+
+        <div class="hero-icon">🎓</div>
+
+        <div class="badge">WELCOME TO QUALITYEDU</div>
+
+        <h1>
+          Learn Smarter.<br>
+          <span>Grow Brighter.</span>
+        </h1>
+
+        <p>
+          Your intelligent learning companion.
+          Ask questions, explore new concepts and
+          discover endless learning possibilities.
+        </p>
+
+        <h3>How can I help you today?</h3>
+
+        <div class="suggestions">
+
+          <button onclick="quickAsk('What is Artificial Intelligence?')">
+            <span>🤖</span>
+            <div>
+              <b>Artificial Intelligence</b>
+              <small>Explore the world of AI</small>
+            </div>
+          </button>
+
+          <button onclick="quickAsk('Explain quality education')">
+            <span>📚</span>
+            <div>
+              <b>Quality Education</b>
+              <small>Learn about SDG 4</small>
+            </div>
+          </button>
+
+          <button onclick="quickAsk('Give me effective study tips')">
+            <span>💡</span>
+            <div>
+              <b>Study Tips</b>
+              <small>Improve your learning</small>
+            </div>
+          </button>
+
+          <button onclick="quickAsk('How can technology improve education?')">
+            <span>💻</span>
+            <div>
+              <b>Digital Learning</b>
+              <small>Discover modern education</small>
+            </div>
+          </button>
+
+        </div>
+      </div>
+
+      <div id="messages"></div>
+
+    </section>
+
+    <!-- INPUT -->
+    <footer class="input-area">
+
+      <div class="input-container">
+
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Ask QualityEdu anything..."
+          autocomplete="off"
+        >
+
+        <button id="sendBtn" onclick="sendMessage()">➤</button>
+
+      </div>
+
+      <p>
+        QualityEdu AI may make mistakes. Verify important information.
+      </p>
+
+    </footer>
+
+  </main>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
